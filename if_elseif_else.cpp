@@ -10,7 +10,7 @@ int main()
    {
     cout<<"child"<<endl;
    }
-else if(age<12 && age<18)
+else if(age>18 && age<22)
     {
         cout<<"tenager"<<endl;
     }

@@ -6,7 +6,7 @@ int main(){                 // ABCDE
    cin>>n;
 
    for (int i=1;i<=n;i++) { //outer loop for rows
-      char ch = 'A';
+      char ch = 'A'; // declare ch here because we want to reset the value from A
 
     for (int j=1;j<=n;j++) { //inner loop start means line starts
          cout<<ch;

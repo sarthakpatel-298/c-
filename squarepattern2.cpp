@@ -4,7 +4,7 @@ int main()                // 9101112
 {
   int n;
   cin>>n;
-  int num = 1;
+  int num = 1; // declare here because we don't want to reset the value of num
 
   for(int i=1;i<=n;i++) {       // this for loop is for rows (outer loop)
 

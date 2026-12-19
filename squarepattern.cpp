@@ -8,7 +8,7 @@ int main()
   for(int i=1;i<=n;i++) {       // this for loop is for rows (outer loop)
 
        for(int j=1;j<=n;j++) {  //this for loop is for columns (inner loop)
-        cout<<j;
+        cout << j ;              // print 1 2 3 4 5 ....
            }
       cout<<endl;
   }

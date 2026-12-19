@@ -1,6 +1,6 @@
-#include<iostream>
-using namespace std;
-int main()
+#include<iostream>        // 12345
+using namespace std;      // 12345
+int main()                // 12345
 {
   int n;
   cin>>n;

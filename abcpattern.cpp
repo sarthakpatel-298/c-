@@ -1,6 +1,6 @@
-#include <iostream>
-using namespace std;
-int main(){
+#include <iostream>         // ABCDE
+using namespace std;        // ABCDE
+int main(){                 // ABCDE
    
    int n;
    cin>>n;

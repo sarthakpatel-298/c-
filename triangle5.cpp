@@ -6,12 +6,12 @@ int main()                    // 123
   cin>>n;
 
   for(int i=1;i<=n;i++){
-        int num = 1;
+        int num = 1;   //declare here because we want to reset from 1
   
        for(int j=1;j<=i;j++) {  
-        cout<<num;
-        num = num + 1;                 
-           }               
+        cout<<num;       // if i=1 (first line) then print 1 
+        num = num + 1;   // if i=2 (second line) then print 1 2              
+           }             // if i=3 (third line) then print 1 2 3 
       cout<<endl;  
   }
     return 0;

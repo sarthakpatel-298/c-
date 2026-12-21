@@ -1,7 +1,7 @@
-#include <iostream>
-using namespace std;
-int main()
-{
+#include <iostream>            //      1
+using namespace std;           //     121
+int main()                    //     12321
+{                             //    1234321
   int n;
   cin>>n;                               //    numbers of this 
 

@@ -1,6 +1,6 @@
-#include <iostream>
-using namespace std;
-int main()
+#include <iostream>              //1111
+using namespace std;             // 222
+int main()                      //   33
 {
   int n;
   cin>>n;                               //    numbers of this 

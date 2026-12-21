@@ -1,18 +1,17 @@
 #include <iostream>
 using namespace std;
 
-//function definition
+                                //function definition
 
-void printhello()  {
+int printhello()  {
     cout << "hello Sarthak Bambharoliya" << endl;
+    return 3;
 
 }
 
 int main() {
-    //function call
-    printhello();
-    printhello();
-    printhello();
-    printhello();
+                                  //function call
+    int value = printhello();
+   cout << value << endl;
     return 0;
 }

@@ -3,10 +3,10 @@ using namespace std;
 int main()
 {
     int n;
-    cin>>n; // read the binary number input from the user
+    cin>>n;         // read the binary number input from the user
 
-    int ans=0; // stores the final converted decimal result
-    int power=1; // tracks the current power of 2 (startts at 2^0 = 1)
+    int ans=0;      // stores the final converted decimal result
+    int power=1;    // tracks the current power of 2 (startts at 2^0 = 1)
 
     while(n>0) {    // binary to decimal               
         int paritydigit = n%10;          // extract the rightmost digit (0 or 1)

@@ -19,6 +19,6 @@ int main ()
             count++;
         }
      }
-     cout<<"count of elements greater than "<<x<<" is "<<count;
+     cout<<"count of elements greater than "<< x <<" is "<< count;
      return 0;
     }

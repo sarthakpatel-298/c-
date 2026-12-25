@@ -12,8 +12,5 @@ while(n>0) {
 }
 cout<<digits<<endl;
 
-
-
-
     return 0;
 }
